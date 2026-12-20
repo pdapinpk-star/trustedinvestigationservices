@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employment Reference Worksheet | Trusted Investigation Services</title>
+<meta name="description" content="A printable worksheet for reading an employment reference. Separate confirmed facts from missing details and prepare a focused follow-up.">
+<style>
+:root{--ink:#192f30;--paper:#f7f6ef;--pine:#104942;--muted:#516362;--rule:#d2d8ce;--mint:#cef1cf}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,sans-serif}
+.wrap{width:min(1100px,91%);margin:auto}
+header,footer,.brand,.buttons,.row,.meter,.totals,.row label{display:flex;align-items:center}
+header,footer,.row,.meter,.totals{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--rule);gap:12px}
+.brand{gap:12px;font-weight:700;letter-spacing:-.025em}
+.brand svg{flex:none}
+.buttons{gap:9px;flex-wrap:wrap}
+button,select{font:inherit;cursor:pointer;color:inherit;border-radius:7px;border:1px solid #a6b6aa;background:transparent}
+button{padding:10px 15px;font-weight:650;font-size:.89rem}
+button:hover{background:#e7eee4}
+.primary{background:var(--pine);color:white;border-color:var(--pine)}
+.primary:hover{background:#173e38}
+:focus-visible{outline:3px solid #dc8d25;outline-offset:3px}
+main{padding:clamp(2rem,5vw,4rem) 0 2.4rem}
+.eyebrow,.num{font:600 .75rem/1.4 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#356c5d}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.08;letter-spacing:-.035em}
+h1{font-size:clamp(2.4rem,5.35vw,4.2rem);margin:.19em 0 .28em}
+.intro{max-width:68ch;font-size:1.07rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(20px,4vw,55px);margin-top:34px;align-items:start}
+h2{font-size:1.72rem}
+.list{border-top:2px solid var(--pine);margin-top:17px}
+.row{padding:17px 0;gap:14px;border-bottom:1px solid var(--rule)}
+.row label{gap:14px;font-weight:650;line-height:1.35}
+.row small{display:block;margin-top:4px;font-size:.88rem;font-weight:400;color:var(--muted)}
+select{padding:10px 9px;min-width:154px;font-size:.92rem;background:#fff;max-width:100%}
+select[data-s="confirmed"]{color:#104d39;background:#e0f2e2;border-color:#8cae97}
+select[data-s="different"]{color:#704218;background:#fff0d9;border-color:#cda976}
+select[data-s="missing"]{background:#e7eceb;color:#314b4e}
+.tip{margin-top:18px;color:var(--muted);font-size:.94rem}
+aside{background:var(--pine);color:white;padding:clamp(22px,3vw,33px);border-radius:14px}
+aside .eyebrow{color:var(--mint)}
+.meter{margin:9px 0 11px;align-items:baseline}
+#reviewed{font:normal 2.8rem Georgia,serif;color:var(--mint)}
+progress{width:100%;height:8px;display:block;appearance:none;border:0;border-radius:8px;overflow:hidden;background:#43716a}
+progress::-webkit-progress-bar{background:#43716a}
+progress::-webkit-progress-value{background:var(--mint)}
+progress::-moz-progress-bar{background:var(--mint)}
+.totals{font-size:.88rem;gap:8px;flex-wrap:wrap;margin-top:14px}
+aside h2{margin:23px 0 13px;padding-top:20px;border-top:1px solid #61867e;font-size:1.55rem}
+#summary{font-size:.98rem;line-height:1.65}
+#copy{background:var(--mint);color:var(--ink);margin-top:18px;border:0}
+#copy:hover{background:#fff}
+#notice{display:block;font-size:.84rem;margin-top:6px}
+footer{gap:15px;flex-wrap:wrap;color:var(--muted);border-top:1px solid var(--rule);padding:20px 0 30px;font-size:.89rem}
+a{color:var(--pine);font-weight:650;text-underline-offset:3px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}main{padding-top:2.3rem}}
+@media(max-width:560px){header{flex-direction:column;align-items:flex-start}.row{align-items:stretch;flex-direction:column;gap:9px}.row label{align-items:flex-start}.num{margin-top:3px}select{margin-left:32px;font-size:1rem}.list{margin-top:13px}}
+@media print{body,aside,select{background:white!important;color:black!important}.wrap{width:100%}main{padding:18px 0}h1{font-size:32px}.grid{display:block;margin-top:22px}.row{flex-direction:row;align-items:center;padding:10px 0;break-inside:avoid}button,progress,#notice{display:none!important}aside{margin-top:16px;border:1px solid #aaa;break-inside:avoid;padding:14px}aside .eyebrow,#reviewed{color:black}.meter{display:inline-block;margin:0}#reviewed{font:inherit}.totals{margin-top:3px}aside h2{margin-top:12px;padding-top:10px}footer{padding:10px 0}.intro,.tip,#summary{font-size:14px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<div class="brand"><svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true"><rect width="30" height="32" x="1" y="3" rx="5" fill="#104942"/><path d="M8 13l3 3 6-7M8 23l3 3 6-7M21 14h4m-4 10h4" stroke="#cef1cf" stroke-width="2" stroke-linecap="round" fill="none"/></svg>Trusted Investigation Services</div>
+<div class="buttons"><button id="reset" type="button">Reset</button><button class="primary" id="print" type="button">Print or save PDF</button></div>
+</header>
+<main class="wrap">
+<p class="eyebrow">Hiring resources &nbsp; / &nbsp; Pakistan</p>
+<h1>Employment reference worksheet</h1>
+<p class="intro">Compare a reference with the applicant’s work history. Mark each detail separately, then use the summary to plan your next conversation.</p>
+<noscript>Enable JavaScript to mark answers and generate a summary.</noscript>
+<div class="grid">
+<section aria-labelledby="checks">
+<h2 id="checks">What did the employer confirm?</h2>
+<div class="list" id="list"></div>
+<p class="tip"><strong>Example.</strong> If HR confirms employment from March to July but gives no job title, mark both dates as confirmed and the title as “Not provided”. A missing answer alone does not show that a claim is false.</p>
+</section>
+<aside aria-label="Review summary">
+<p class="eyebrow">Review progress</p>
+<div class="meter"><span id="reviewed">0 / 5</span><span>details reviewed</span></div>
+<progress id="bar" max="5" value="0" aria-label="Details reviewed"></progress>
+<div class="totals"><span id="yes"></span><span id="diff"></span><span id="missing"></span></div>
+<h2>Follow-up notes</h2>
+<p id="summary" aria-live="polite"></p>
+<button type="button" id="copy">Copy notes</button>
+<span id="notice" role="status"></span>
+</aside>
+</div>
+</main>
+<footer class="wrap"><span>Published by <a href="https://pakprivatedetective.com/">Pak Private Detective Agency</a></span><span>No names required. Selections stay in your browser.</span></footer>
+<script>
+const fields = [
+  ['Employer', 'Check the legal name if a trading name appears.'],
+  ['Job title', 'Compare the official title with the role described.'],
+  ['Start date', 'Use the same month and year format.'],
+  ['End date', 'For a current role, check employment is ongoing.'],
+  ['Work arrangement', 'Check full-time, part-time or contract status.']
+];
+const states = {pending:'Not reviewed', confirmed:'Confirmed', different:'Differs', missing:'Not provided'};
+const el = id => document.getElementById(id);
+const inputs = fields.map(([name,hint],i) => {
+  const row = document.createElement('div');
+  row.className = 'row';
+  const label = document.createElement('label');
+  const select = document.createElement('select');
+  select.id = 'detail-' + i;
+  label.htmlFor = select.id;
+  const index = document.createElement('span');
+  index.className = 'num';
+  index.textContent = String(i+1).padStart(2,'0');
+  const title = document.createElement('span');
+  title.textContent = name;
+  const help = document.createElement('small');
+  help.textContent = hint;
+  title.append(help);
+  label.append(index,title);
+  for (const [key,text] of Object.entries(states)) select.add(new Option(text,key));
+  select.addEventListener('change', update);
+  row.append(label,select);
+  el('list').append(row);
+  return select;
+});
+function review(values) {
+  const groups = {confirmed:[],different:[],missing:[],pending:[]};
+  values.forEach((value,i) => groups[value].push(fields[i][0].toLowerCase()));
+  const parts = [];
+  if (groups.confirmed.length) parts.push('Confirmed — ' + groups.confirmed.join(', ') + '.');
+  if (groups.different.length) parts.push('Ask the applicant to clarify the following differences — ' + groups.different.join(', ') + '.');
+  if (groups.missing.length) parts.push('With permission, ask the employer for the missing details — ' + groups.missing.join(', ') + '.');
+  if (groups.pending.length) parts.push('Still to review — ' + groups.pending.join(', ') + '.');
+  if (groups.confirmed.length === fields.length) parts.push('Record the source and date of the reply in your own file.');
+  return {groups, text: parts.join(' ')};
+}
+function update(){
+  const values = inputs.map(s => {s.dataset.s = s.value; return s.value});
+  const {groups,text} = review(values);
+  const n = fields.length - groups.pending.length;
+  el('bar').value = n;
+  el('reviewed').textContent = n + ' / ' + fields.length;
+  el('yes').textContent = groups.confirmed.length + ' confirmed';
+  el('diff').textContent = groups.different.length + (groups.different.length === 1 ? ' differs' : ' differ');
+  el('missing').textContent = groups.missing.length + ' not provided';
+  el('summary').textContent = text;
+  el('notice').textContent = '';
+}
+el('reset').onclick = () => {inputs.forEach(s => s.value='pending');update()};
+el('print').onclick = () => window.print();
+el('copy').onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(el('summary').textContent);
+    el('notice').textContent = 'Notes copied.';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(el('summary'));
+    window.getSelection().removeAllRanges();
+    window.getSelection().addRange(range);
+    el('notice').textContent = 'Notes selected. Use your device’s Copy command.';
+  }
+};
+update();
+</script>
+</body>
+</html>
